@@ -28,7 +28,7 @@ jobs:
     permissions:
       contents: write
       actions: read
-    uses: Neurai-Technologies/production-pipeline/.github/workflows/reusable-promote.yml@10adbd73a141a163ae937146f0e0987fa63e50dc # v0.1.7
+    uses: Neurai-Technologies/production-pipeline/.github/workflows/reusable-promote.yml@e5bd86bcd6062090ae7626320fe62d51a5b258e3 # v0.1.11
     with:
       source-branch: ci
       target-branch: main
